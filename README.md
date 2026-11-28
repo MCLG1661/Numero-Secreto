@@ -13,6 +13,10 @@ Mais do que um exercício introdutório, este projeto representa o início da mi
 ![Oracle](https://img.shields.io/badge/Oracle-Next%20Education-F80000?logo=oracle&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
 
+## English overview
+
+An introductory JavaScript web game from Oracle Next Education (ONE) G9 BR. Players guess a secret number and use the feedback from each attempt to narrow down their next guess.
+
 ---
 
 ## 🌐 Experimente o Projeto
